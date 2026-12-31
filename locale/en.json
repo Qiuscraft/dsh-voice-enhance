@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Voice input enhance",
+    "description": "Retry with exponential backoff and jitter while showing retry status and error details, and send a recording-intent transcript automatically. Add custom recognizers using OpenAI-compatible or DashScope (including Qwen-Audio-ASR) protocols, with environment or direct API keys, and check connectivity.",
+    "detail": "docs/DETAIL.md"
+  }
+}

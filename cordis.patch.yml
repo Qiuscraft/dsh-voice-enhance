@@ -1,0 +1,5 @@
+# Adds only the voice-enhance plugin row. The official voice input bundle stays enabled:
+# it supplies the speech Remote, providers, and the provider/preparation settings page.
+- insert:
+    - id: voice-enhance
+      name: dsh-voice-enhance

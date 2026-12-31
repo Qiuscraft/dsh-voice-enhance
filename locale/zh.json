@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "语音输入增强",
+    "description": "同一段录音按指数退避与抖动自动重试，重试时显示状态与错误详情；录音中点击发送即识别后自动提交。支持新增自定义识别提供商，可选 OpenAI 兼容或 DashScope（含 Qwen-Audio-ASR）协议、环境变量或直填 API Key，并检查连通性。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

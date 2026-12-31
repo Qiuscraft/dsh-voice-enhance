@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="Voice input enhance">
+  <rect x="6" y="6" width="108" height="108" rx="26" fill="#eef3ff"/>
+  <rect x="45" y="24" width="24" height="42" rx="12" fill="#3157d5"/>
+  <path d="M34 52a23 23 0 0 0 46 0" fill="none" stroke="#3157d5" stroke-width="6" stroke-linecap="round"/>
+  <path d="M57 75v11" fill="none" stroke="#3157d5" stroke-width="6" stroke-linecap="round"/>
+  <path d="M43 86h28" fill="none" stroke="#3157d5" stroke-width="6" stroke-linecap="round"/>
+  <path d="M85 78a21 21 0 1 0 6-17" fill="none" stroke="#e26a3c" stroke-width="6" stroke-linecap="round"/>
+  <path d="M89 53l3 9-9 2" fill="none" stroke="#e26a3c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
